@@ -1,0 +1,38 @@
+*{
+    margin: 0; padding: 0;
+}
+a{
+    text-decoration: none;
+}
+ul>li{
+    list-style: none;
+}
+img{
+    width: 100%;
+}
+h1 img{
+    width: 200px;
+}
+section{
+    padding: 50px 0;
+}
+.sec1 h2{
+    font-size: 2rem;
+    font-weight: 600;
+    color: #000;
+}
+.sec1 h5{
+    color: #333;
+}
+.sec2 h1{
+    font-size: 3rem;
+    font-weight: 900;
+}
+.sec2 h4{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+.sec2 h5{
+    text-align: center;
+    line-height: 2;
+}
